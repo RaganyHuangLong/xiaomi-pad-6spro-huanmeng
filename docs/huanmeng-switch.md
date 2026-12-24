@@ -315,6 +315,14 @@ Chrome 和 ZCode 里随机出现白色、黑色小方块，鼠标一动或一放
 
 以后进 macOS 一律用"关机后按住电源 + 音量上"，按键进 recovery 不写 misc。从 macOS 回安卓：点"重新启动"或"关机"进 fastboot，再长按电源约 10 秒强制重启，出 corrupt 画面按电源。
 
+### 9.8 微信一启动就崩
+
+微信 4.2.1 用 `open -a` 启动，启动后几秒到二十几秒 SIGSEGV，`pc = 0`；从访达双击启动正常。原因是启动服务在平板上把 `/Applications` 下的应用登记成 `/System/Volumes/Data/Applications/…`，微信的加载器对这种写法敏感，其他应用不受影响。和原生 Mac 逐项对照过，十个路径接口两边相同，只有启动服务登记的写法不同。现在的用法、对照数据、还没解决的，见 [wechat-launch-crash.md](wechat-launch-crash.md)。
+
+### 9.9 菜单栏温度显示
+
+给这台平板写了一个 206 行的小程序 ShengThermal：菜单栏显示最热的 CPU 簇温度，下拉看 8 个分区和电池温度。数据来自内核的 `kern.unixnu_disp_diag` 和 `kern.unixnu_charger_diag`，只读，不做控制。源码和说明在 [tools/thermal/](../tools/thermal/README.md)。
+
 ## 10. 没解决的、没验证的
 
 - 合盖闪屏。

@@ -1,0 +1,32 @@
+# 平板上正在运行、可执行文件在 /Applications 下的进程（ps 的 comm 列）
+ | 493 Thu Dec 24 18:47:23 2026 | /System/Applications/Siri AI.app/Contents/MacOS/Siri AI
+ | 584 Thu Dec 24 18:47:30 2026 | /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
+ | 670 Thu Dec 24 18:47:44 2026 | /System/Applications/FindMy.app/Contents/PlugIns/FindMyWidgetPeople.appex/Contents/MacOS/FindMyWidgetPeople
+ | 684 Thu Dec 24 18:47:46 2026 | /System/Applications/Weather.app/Contents/PlugIns/WeatherWidget.appex/Contents/MacOS/WeatherWidget
+ | 691 Thu Dec 24 18:47:47 2026 | /System/Applications/Clock.app/Contents/PlugIns/WorldClockWidget.appex/Contents/MacOS/WorldClockWidget
+ | 695 Thu Dec 24 18:47:47 2026 | /System/Applications/Journal.app/Contents/PlugIns/JournalWidgetsSecure.appex/Contents/MacOS/JournalWidgetsSecure
+ | 699 Thu Dec 24 18:47:48 2026 | /System/Applications/FindMy.app/Contents/PlugIns/FindMyWidgetItems.appex/Contents/MacOS/FindMyWidgetItems
+ | 704 Thu Dec 24 18:47:50 2026 | /System/Applications/Podcasts.app/Contents/PlugIns/PodcastsWidget.appex/Contents/MacOS/PodcastsWidget
+ | 705 Thu Dec 24 18:47:50 2026 | /System/Applications/VoiceMemos.app/Contents/PlugIns/VoiceMemosSettingsWidgetExtension.appex/Contents/MacOS/VoiceMemosSettingsWidgetExtension
+ | 706 Thu Dec 24 18:47:51 2026 | /System/Applications/Home.app/Contents/PlugIns/HomeWidget.appex/Contents/MacOS/HomeWidget
+ | 707 Thu Dec 24 18:47:51 2026 | /System/Applications/Home.app/Contents/PlugIns/HomeEnergyWidgetsExtension.appex/Contents/MacOS/HomeEnergyWidgetsExtension
+ | 710 Thu Dec 24 18:47:51 2026 | /System/Applications/VoiceMemos.app/Contents/PlugIns/RecordWidgetExtension.appex/Contents/MacOS/RecordWidgetExtension
+ | 713 Thu Dec 24 18:47:51 2026 | /System/Applications/Weather.app/Contents/PlugIns/WeatherIntents.appex/Contents/MacOS/WeatherIntents
+ | 714 Thu Dec 24 18:47:51 2026 | /System/Applications/Journal.app/Contents/PlugIns/JournalWidgets.appex/Contents/MacOS/JournalWidgets
+ | 715 Thu Dec 24 18:47:51 2026 | /System/Applications/Stocks.app/Contents/PlugIns/StocksWidget.appex/Contents/MacOS/StocksWidget
+ | 744 Thu Dec 24 18:48:01 2026 | /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+ | 759 Thu Dec 24 18:48:03 2026 | /System/Applications/Calendar.app/Contents/Extensions/CalendarIntentsExtension.appex/Contents/MacOS/CalendarIntentsExtension
+ | 761 Thu Dec 24 18:48:03 2026 | /System/Applications/Messages.app/Contents/Extensions/MessagesActionExtension.appex/Contents/MacOS/MessagesActionExtension
+ | 763 Thu Dec 24 18:48:03 2026 | /System/Applications/Calendar.app/Contents/PlugIns/CalendarWidgetExtension.appex/Contents/MacOS/CalendarWidgetExtension
+ | 823 Thu Dec 24 18:48:18 2026 | /System/Volumes/Data/Applications/ZCode.app/Contents/Frameworks/ZCode Helper.app/Contents/MacOS/ZCode Helper
+ | 824 Thu Dec 24 18:48:18 2026 | /System/Volumes/Data/Applications/ZCode.app/Contents/Frameworks/ZCode Helper.app/Contents/MacOS/ZCode Helper
+ | 827 Thu Dec 24 18:48:18 2026 | /System/Volumes/Data/Applications/ZCode.app/Contents/Frameworks/ZCode Helper.app/Contents/MacOS/ZCode Helper
+ | 828 Thu Dec 24 18:48:19 2026 | /System/Volumes/Data/Applications/ZCode.app/Contents/Frameworks/ZCode Helper (Renderer).app/Contents/MacOS/ZCode Helper (Renderer)
+ | 831 Thu Dec 24 18:48:24 2026 | /System/Volumes/Data/Applications/ZCode.app/Contents/Frameworks/ZCode Helper.app/Contents/MacOS/ZCode Helper
+ | 832 Thu Dec 24 18:48:24 2026 | /System/Volumes/Data/Applications/ZCode.app/Contents/Frameworks/ZCode Helper.app/Contents/MacOS/ZCode Helper
+ 1435 Thu Dec 24 22:05:50 2026 | /System/Applications/System Settings.app/Contents/MacOS/System Settings
+ 2371 Thu Dec 24 22:26:51 2026 | /Applications/ShengThermal.app/Contents/MacOS/ShengThermal
+ 2411 Thu Dec 24 22:27:23 2026 | /System/Volumes/Data/Applications/ZCode.app/Contents/Frameworks/ZCode Helper.app/Contents/MacOS/ZCode Helper
+ 5019 Thu Dec 24 23:32:41 2026 | /Applications/WeChat.app/Contents/MacOS/WeChat
+ 5036 Thu Dec 24 23:33:24 2026 | /Applications/WeChat.app/Contents/MacOS/WeChatHelper.app/Contents/MacOS/WeChatHelper
+ 5040 Thu Dec 24 23:33:25 2026 | /Applications/WeChat.app/Contents/MacOS/WeChatHelper.app/Contents/MacOS/WeChatHelper

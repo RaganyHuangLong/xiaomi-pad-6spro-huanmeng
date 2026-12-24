@@ -1,6 +1,6 @@
 # 小米平板 6S Pro（sheng，16GB）安卓 + macOS 双系统：换用 UniXNU 幻梦分支的完整记录
 
-2026-12-23，在一台 **16GB + 1TB、安卓 OS3.0.306.0.WNXCNXM、引导程序已解锁** 的小米平板 6S Pro 上，把 macOS 27.3 的内核、驱动和后台服务从上游 `macos-lab` 底座换成了幻梦分支（`huanmeng/20261223`），在本机从源码编出来，刷进 `recovery_b` 分区。12-24 定位了 Chromium/Electron 应用的花屏并找到绕过。
+2026-12-23，在一台 **16GB + 1TB、安卓 OS3.0.306.0.WNXCNXM、引导程序已解锁** 的小米平板 6S Pro 上，把 macOS 27.3 的内核、驱动和后台服务从上游 `macos-lab` 底座换成了幻梦分支（`huanmeng/20261223`），在本机从源码编出来，刷进 `recovery_b` 分区。12-24 定位了 Chromium/Electron 应用的花屏并找到绕过；同一天查清了微信一启动就崩的原因，另外有一个给这台平板写的菜单栏温度显示小程序。
 
 本仓库只放**我做出来的东西**：这一段的记录，和在本机实跑过的脚本。不含任何系统镜像、苹果 IPSW、小米线刷包，也不含上游代码。
 
@@ -15,7 +15,7 @@
 | `macos` 分区 | 843.40 GiB | — |
 | `userdata` | 128 GiB，安卓 | — |
 
-已知问题：Chromium/Electron 应用花屏（有绕过）、没有真睡眠、合盖后屏幕每秒闪一下、在 macOS 里点"关机"会进 fastboot。细节见 [docs/huanmeng-switch.md](docs/huanmeng-switch.md) 第 0 节和第 9 节。
+已知问题：Chromium/Electron 应用花屏（有绕过）、微信经启动服务启动会崩而从访达启动正常（原因查清，平台没修）、没有真睡眠、合盖后屏幕每秒闪一下、在 macOS 里点"关机"会进 fastboot。细节见 [docs/huanmeng-switch.md](docs/huanmeng-switch.md) 第 0 节和第 9 节，微信的见 [docs/wechat-launch-crash.md](docs/wechat-launch-crash.md)。
 
 ## 怎么进两个系统
 
@@ -31,6 +31,10 @@
 | [docs/huanmeng-switch.md](docs/huanmeng-switch.md) | 主记录：为什么换、幻梦和上游差在哪、总体做法、要准备什么、16GB 机型的 12 处适配、七次开编各死在哪、核对与做镜像、上机时间线、上机后的问题、没解决的事、各版本对照 |
 | [docs/chromium-flicker.md](docs/chromium-flicker.md) | Chromium/Electron 花屏：现象、复现方法、对照数据、原因（显卡驱动 NativeMetal 的 FastSync）、解法、性能代价 |
 | [docs/evidence/chromium-flicker/](docs/evidence/chromium-flicker/) | 花屏对照的原始记录、性能数据，以及提给幻梦仓库的议题正文 |
+| [docs/wechat-launch-crash.md](docs/wechat-launch-crash.md) | 微信一启动就崩：取决于用哪条路径启动。现象、哪些启动方式会崩、原因（启动服务在平板上把应用登记成物理路径）、和原生 Mac 的逐项对照、现在的用法、怎么彻底解决、没验证的 |
+| [docs/evidence/wechat-launch-crash/](docs/evidence/wechat-launch-crash/) | 对照程序在原生 Mac 和平板上的完整输出，平板上各应用的登记路径和运行中进程的路径 |
+| [tools/pathcheck/](tools/pathcheck/) | 路径对照程序：同一个文件的两种写法问十个系统接口，再问启动服务。只读。用法见 [tools/pathcheck/README.md](tools/pathcheck/README.md) |
+| [tools/thermal/](tools/thermal/) | 菜单栏温度显示 ShengThermal（这台平板上写的）：源码、启动项、构建、安装、卸载。只读显示，不做控制。见 [tools/thermal/README.md](tools/thermal/README.md) |
 | [tools/hm/](tools/hm/) | 换幻梦分支用的一套脚本：取源码、适配、预取输入、本机编内核和负载、核对、组装、做 recovery 镜像。用法见 [tools/hm/README.md](tools/hm/README.md) |
 | [tools/flicker/](tools/flicker/) | 花屏的复现与对照脚本。用法见 [tools/flicker/README.md](tools/flicker/README.md) |
 

@@ -1,0 +1,22 @@
+-rwxr-xr-x  1 unixnu  wheel  54952 Dec 24 23:48 /tmp/sheng-pathcheck/pathcheck
+系统：Version 27.3 (Build 26C5035r)
+对象：/Applications/WeChat.app
+写法1：/Applications/WeChat.app/Contents/Info.plist
+写法2：/System/Volumes/Data/Applications/WeChat.app/Contents/Info.plist
+
+接口                                 | 写法1 进去                               | 写法2 进去                               | 结果是否相同
+---------------------------------------+----------------------------------------------+----------------------------------------------+-----------
+realpath()                             | /Applications/WeChat.app/Contents/Info.plist | /System/Volumes/Data/Applications/WeChat.app/Contents/Info.plist | 不同
+fcntl(F_GETPATH)                       | /Applications/WeChat.app/Contents/Info.plist | /Applications/WeChat.app/Contents/Info.plist | 相同
+getattrlist(ATTR_CMN_FULLPATH)         | /Applications/WeChat.app/Contents/Info.plist | /Applications/WeChat.app/Contents/Info.plist | 相同
+statfs()                               | /System/Volumes/Data ← /dev/disk2s1 (apfs) 标志 0x4809000 st_dev 16777219 | /System/Volumes/Data ← /dev/disk2s1 (apfs) 标志 0x4809000 st_dev 16777219 | 相同
+FSPathMakeRef + FSRefMakePath          | /Applications/WeChat.app/Contents/Info.plist | /Applications/WeChat.app/Contents/Info.plist | 相同
+CFURLCreateFileReferenceURL            | /Applications/WeChat.app/Contents/Info.plist | /Applications/WeChat.app/Contents/Info.plist | 相同
+stringByResolvingSymlinksInPath        | /Applications/WeChat.app/Contents/Info.plist | /Applications/WeChat.app/Contents/Info.plist | 相同
+stringByStandardizingPath              | /Applications/WeChat.app/Contents/Info.plist | /System/Volumes/Data/Applications/WeChat.app/Contents/Info.plist | 不同
+NSURL URLByResolvingSymlinksInPath     | /Applications/WeChat.app/Contents/Info.plist | /Applications/WeChat.app/Contents/Info.plist | 相同
+Spotlight kMDItemPath（问应用包） | /Applications/WeChat.app                     | /Applications/WeChat.app                     | 相同
+
+启动服务登记的路径（标识 com.tencent.xinWeChat）：
+    /System/Volumes/Data/Applications/WeChat.app
+运行退出码=0

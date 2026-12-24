@@ -1,0 +1,25 @@
+# 平板 macOS 27.3（幻梦底座）/Applications 下每个应用，启动服务登记的路径
+包：/Applications/ErhaiStatus.app
+启动服务登记的路径（标识 org.erhai.status）：
+    /System/Volumes/Data/Applications/ErhaiStatus.app
+包：/Applications/Google Chrome.app
+启动服务登记的路径（标识 com.google.Chrome）：
+    /System/Volumes/Data/Applications/Google Chrome.app
+包：/Applications/Safari.app
+启动服务登记的路径（标识 com.apple.Safari）：
+    /System/Volumes/preboot/Cryptexes/App/System/Applications/Safari.app
+包：/Applications/ShengThermal.app
+启动服务登记的路径（标识 local.sheng-thermal）：
+    /System/Volumes/Data/Applications/ShengThermal.app
+包：/Applications/WeChat.app
+启动服务登记的路径（标识 com.tencent.xinWeChat）：
+    /System/Volumes/Data/Applications/WeChat.app
+包：/Applications/wpsoffice.app
+启动服务登记的路径（标识 com.kingsoft.wpsoffice.mac）：
+    /System/Volumes/Data/Applications/wpsoffice.app
+包：/Applications/Xiaomi Fingerprint.app
+启动服务登记的路径（标识 org.unixnu.sheng.fingerprint）：
+    /System/Volumes/Data/Applications/Xiaomi Fingerprint.app
+包：/Applications/ZCode.app
+启动服务登记的路径（标识 dev.zcode.app）：
+    /System/Volumes/Data/Applications/ZCode.app
