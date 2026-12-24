@@ -49,4 +49,4 @@
 
 - 幻梦分支：[zus12873/unixnu-huanmeng](https://github.com/zus12873/unixnu-huanmeng)
 - 上游：[UniXNU/UniXNU-sheng](https://github.com/UniXNU/UniXNU-sheng)、[UniXNU/NativeMetal](https://github.com/UniXNU/NativeMetal)
-- 提给幻梦仓库的议题：[zus12873/unixnu-huanmeng#4](https://github.com/zus12873/unixnu-huanmeng/issues/4)（花屏的定位与绕过）
+- 提给幻梦仓库的议题：[zus12873/unixnu-huanmeng#4](https://github.com/zus12873/unixnu-huanmeng/issues/4)（花屏的定位与绕过）、[#5](https://github.com/zus12873/unixnu-huanmeng/issues/5)（微信一启动就崩：取决于用哪条路径启动）
