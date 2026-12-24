@@ -11,11 +11,18 @@
 | 位置 | 内容 | 怎么进 |
 |---|---|---|
 | b 槽 | 安卓，原厂，没动过 | 正常开机 |
-| `recovery_b` 分区 | 幻梦分支的 macOS 启动镜像（本机构建，代号 `hm23d`） | 关机后按住 **电源 + 音量上**；或 `fastboot reboot recovery` |
+| `recovery_b` 分区 | 幻梦分支的 macOS 启动镜像（本机构建，代号 `hm23d`） | 关机后按住 **电源 + 音量上**。不要用 `fastboot reboot recovery`，见下面"怎么进两个系统" |
 | `macos` 分区 | 843.40 GiB | — |
 | `userdata` | 128 GiB，安卓 | — |
 
 已知问题：Chromium/Electron 应用花屏（有绕过）、没有真睡眠、合盖后屏幕每秒闪一下、在 macOS 里点"关机"会进 fastboot。细节见 [docs/huanmeng-switch.md](docs/huanmeng-switch.md) 第 0 节和第 9 节。
+
+## 怎么进两个系统
+
+- **进安卓**：正常开机。解锁后的平板会先出橙色的 "device is corrupt" 画面，**30 秒内短按一下电源键**，不按会自动关机。
+- **进 macOS**：在关机状态下按住 **电源 + 音量上**。
+- **从 macOS 回安卓**：在 macOS 里点"重新启动"或"关机"，平板会进 fastboot。在 fastboot 界面长按电源键约 10 秒强制重启，出 corrupt 画面后照上面按电源。连着电脑的话也可以用 `fastboot reboot`。
+- **不要用 `fastboot reboot recovery` 进 macOS。** 它会往 misc 分区写一个"下次进 recovery"的标记，macOS 不会清掉，之后每次开机都进 macOS，安卓进不去。我自己踩过一回，修法见主记录第 9.7 节。
 
 ## 目录
 

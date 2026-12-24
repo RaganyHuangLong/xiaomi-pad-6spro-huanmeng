@@ -12,7 +12,7 @@
 | 安卓 | 没动。正常开机进安卓 |
 | macOS | 27.3（26C5035r），原生 16 KB 页；幻梦分支 `huanmeng/20261223`，本机 Xcode 26.3 编 |
 | 镜像 | `recovery-v1r-16gb-hm23d.avb.img`，104,857,600 字节，sha256 `b4978d6b9a251333c54e64e6a57aa485799a6e9b6d2ba8352847b0898083a1ed`，12-23 22:54 刷进 `recovery_b` |
-| 进 macOS | 关机后按住 **电源 + 音量上**；或 `fastboot reboot recovery` |
+| 进 macOS | 关机后按住 **电源 + 音量上**。**不要用 `fastboot reboot recovery`**，用了之后每次开机都会进 macOS、进不了安卓，见 9.7 |
 | 分区 | 不变：`userdata` 128 GiB 给安卓，`macos` 分区 843.40 GiB |
 
 源码版本（构建清单里的提交号）：UniXNU `cc2d2cff`、UniXNU-sheng `d076e96b`、NativeMetal `40ca63f`、UniXNU-sm8550-common `1c97c288`。完整清单在 [tools/hm/repos-sync.20261223.local.json](../tools/hm/repos-sync.20261223.local.json)。
@@ -26,6 +26,7 @@
 - **合盖后屏幕每秒闪一下**，没解决。
 - **在 macOS 里点"关机"会直接进 fastboot**，和换之前一样。要真关机就长按电源约 10 秒。
 - **装着键盘盖时插充电器**能不能认出，最终版上没有直接验证（见第 9 节）。
+- **别用 `fastboot reboot recovery` 进 macOS**。用了之后每次开机都进 macOS、进不了安卓，见 9.7。
 
 ## 1. 为什么换
 
@@ -232,8 +233,10 @@ fastboot reboot bootloader
 fastboot boot recovery-v1r-16gb-<标签>.img   # 临时启动，只进内存，不写分区
     …在平板上验证…
 fastboot flash recovery_b recovery-v1r-16gb-<标签>.avb.img
-fastboot reboot recovery
+fastboot reboot                              # 普通重启。出 corrupt 画面后 30 秒内短按电源，进安卓
 ```
+
+刷完之后进 macOS 用"关机后按住电源 + 音量上"，**不要用 `fastboot reboot recovery`**（我当时用了，见 9.7）。
 
 时间线（Mac 上的时钟）：
 
@@ -247,7 +250,7 @@ fastboot reboot recovery
 | 20:46 | 临时启动 `hm23d`，进桌面稳跑 |
 | 22:25 | 读数核对是在跑 `hm23d`：`kern.maxvnodes` 98304、`hw.pagesize` 16384、`hw.memsize` 16,066,887,680、显示和显卡计数器无错 |
 | 22:54:54 | `flash`：刷进 `recovery_b`，2.4 秒 |
-| 22:55 | `reboot-recovery`，从 `recovery_b` 启动 |
+| 22:55 | 用了 `fastboot reboot recovery`，从 `recovery_b` 启动。**这一步埋了 9.7 的坑** |
 | 22:59 | 核对：跑的是 `hm23d` |
 
 几件要知道的：
@@ -297,6 +300,20 @@ Chrome 和 ZCode 里随机出现白色、黑色小方块，鼠标一动或一放
 - 时区默认是美国太平洋时间，要自己改。
 - 满载时大核到 97°C。
 - 遇到过"Chrome 播一会儿视频后卡住"，没有单独量过。
+
+### 9.7 用了 `fastboot reboot recovery` 之后进不了安卓
+
+刷完 `hm23d` 那天晚上（22:55），我用 `fastboot reboot recovery` 让平板从 `recovery_b` 启动来验证。这条命令会往 misc 分区写一个"下次进 recovery"的标记，macOS 不会清它。结果第二天每次开机都直接进 macOS，安卓进不去。安卓分区和启动标记都没坏，只是轮不到它启动。
+
+修法（12-24 做过，前后几分钟）：
+
+1. 平板进 fastboot。在 macOS 里点"关机"就会直接进 fastboot。
+2. 把 `recovery_b` 临时刷回原厂的 `recovery.img`，然后 `fastboot reboot`。
+3. 标记还在，平板进原厂 recovery 的菜单。用音量键选"重启设备"，电源键确认。**别选"清除数据"。** 原厂 recovery 退出时把标记清掉。
+4. 出橙色的 "device is corrupt" 画面，30 秒内短按电源键，进安卓。
+5. 再进 fastboot，把 `hm23d` 刷回 `recovery_b`，`fastboot reboot`，同样在 corrupt 画面按电源进安卓。
+
+以后进 macOS 一律用"关机后按住电源 + 音量上"，按键进 recovery 不写 misc。从 macOS 回安卓：点"重新启动"或"关机"进 fastboot，再长按电源约 10 秒强制重启，出 corrupt 画面按电源。
 
 ## 10. 没解决的、没验证的
 
