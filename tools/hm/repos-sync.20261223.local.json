@@ -1,0 +1,261 @@
+{
+  "_comment": "本地生成的 20261223 版清单：作者今天推到各 fork 的 huanmeng/20261223 分支（工作区自带的 repos-sync.json 仍停在 12-18 的 huanmeng/main）",
+  "repositories": [
+    {
+      "path": "UniXNU",
+      "owner": "zus12873",
+      "repo": "UniXNU",
+      "commit": "cc2d2cff742a9bd0a578c183eef6de05d22b61bb",
+      "note": "核心仓"
+    },
+    {
+      "path": "UniXNU-sheng",
+      "owner": "zus12873",
+      "repo": "UniXNU-sheng",
+      "commit": "d076e96b204955999bf09b521d96bdb5aa320cd2",
+      "note": "设备仓（含底座切分辨率修复）"
+    },
+    {
+      "path": "UniXNU-sm8550-common",
+      "owner": "zus12873",
+      "repo": "UniXNU-sm8550-common",
+      "commit": "1c97c2882f24ddc1272aedeeaae31ce715bce26d",
+      "note": "SoC 仓（只取其中的 Sm8550Platform 作本地模块）"
+    },
+    {
+      "path": "deps/ArmDTPlatform",
+      "owner": "zus12873",
+      "repo": "ArmDTPlatform",
+      "commit": "0ad6457f0da4867e402c65dba9eb990092d35507",
+      "note": "本地模块：USB 主机设备的供电父节点"
+    },
+    {
+      "path": "deps/QcomDwc3",
+      "owner": "zus12873",
+      "repo": "QcomDwc3",
+      "commit": "cea6ab39ae792ce433e1e947c4e7f5148f903cd3",
+      "note": "本地模块：USB3/DP 控制器（4 通道 DP 后重启 USB3 PHY）"
+    },
+    {
+      "path": "deps/GopFramebuffer",
+      "owner": "zus12873",
+      "repo": "GopFramebuffer",
+      "commit": "3c25590c4a5540e0cd4d070a345fffaa9b69742c",
+      "note": "本地模块：显示（唤醒、扫描输出释放）"
+    },
+    {
+      "path": "deps/Ath12kWifi",
+      "owner": "zus12873",
+      "repo": "Ath12kWifi",
+      "commit": "3c88f01029792fe5850d53aa4835265b0e166ff1",
+      "note": "本地模块：无线（AWDL）"
+    },
+    {
+      "path": "deps/QcomIris",
+      "owner": "UniXNU",
+      "repo": "QcomIris",
+      "commit": "d037ff989b174053979275f0cb444811fa397c86",
+      "ref": "pull/3/head",
+      "note": "本地模块：视频硬解（提交只在已关闭的 PR #3 分支上）"
+    },
+    {
+      "path": "NativeMetal",
+      "owner": "zus12873",
+      "repo": "NativeMetal",
+      "commit": "40ca63fee5a90b91495782f2179745068982b475",
+      "note": "显卡插件"
+    },
+    {
+      "path": "UniXNU/drivers/DarwinBoot",
+      "owner": "zus12873",
+      "repo": "DarwinBoot",
+      "commit": "d4caa2cfac31975b80b1bd7f2c2e53e25ec55dfa"
+    },
+    {
+      "path": "UniXNU/kits/ArmSmmu4K",
+      "owner": "zus12873",
+      "repo": "ArmSmmu4K",
+      "commit": "1ed0093b003d6f90cbd2f93f01f2c27cb4afeaec"
+    },
+    {
+      "path": "UniXNU/drivers/Adreno740",
+      "owner": "zus12873",
+      "repo": "Adreno740",
+      "commit": "0bd6c5e4528833401bd635224862c3f111587866"
+    },
+    {
+      "path": "UniXNU/drivers/AdrenoMetal",
+      "owner": "zus12873",
+      "repo": "AdrenoMetal",
+      "commit": "a28c12ee2abee7ad6297c43f54a2629a6c3c33d1"
+    },
+    {
+      "path": "UniXNU/drivers/AppleKeyStoreState",
+      "owner": "zus12873",
+      "repo": "AppleKeyStoreState",
+      "commit": "f08daaacce161c5eb462c5fc29fc3aded248e1a9"
+    },
+    {
+      "path": "UniXNU/drivers/ArmCpu",
+      "owner": "zus12873",
+      "repo": "ArmCpu",
+      "commit": "13a27d44b1693cfe9073af6ab6264f8a307eccf7"
+    },
+    {
+      "path": "UniXNU/drivers/ArmDTPlatform",
+      "owner": "zus12873",
+      "repo": "ArmDTPlatform",
+      "commit": "8491e9868afb0571385a875a9c1a4cb3f0dadd18"
+    },
+    {
+      "path": "UniXNU/drivers/ArmVirtPlatform",
+      "owner": "UniXNU",
+      "repo": "ArmVirtPlatform",
+      "commit": "d1423a8bceac4be0478a93d9173587111c040084"
+    },
+    {
+      "path": "UniXNU/drivers/GopFramebuffer",
+      "owner": "zus12873",
+      "repo": "GopFramebuffer",
+      "commit": "0bf473b11adca6264a81507e8af463fd414ac37c"
+    },
+    {
+      "path": "UniXNU/drivers/NativeMetal",
+      "owner": "zus12873",
+      "repo": "NativeMetal",
+      "commit": "40ca63fee5a90b91495782f2179745068982b475"
+    },
+    {
+      "path": "UniXNU/drivers/NativeIOA2Audio",
+      "owner": "UniXNU",
+      "repo": "NativeIOA2Audio",
+      "commit": "b96ef3d69b65cd8a63dbb682481dc4711539c235"
+    },
+    {
+      "path": "UniXNU/drivers/QcomBaseband",
+      "owner": "UniXNU",
+      "repo": "QcomBaseband",
+      "commit": "22109ca67af785d751fa671517085ed6903aa885"
+    },
+    {
+      "path": "UniXNU/drivers/QcomGeniSpi",
+      "owner": "UniXNU",
+      "repo": "QcomGeniSpi",
+      "commit": "d73c35bae52f2404477c352239920ca5df8fba01"
+    },
+    {
+      "path": "UniXNU/drivers/QcomSdx70Baseband",
+      "owner": "UniXNU",
+      "repo": "QcomSdx70Baseband",
+      "commit": "d9af5fa67daa0610aaed5bac454368c83d170ce0"
+    },
+    {
+      "path": "UniXNU/drivers/RamBlock",
+      "owner": "zus12873",
+      "repo": "RamBlock",
+      "commit": "847e7207056bd9d2b93543b43cc272fdf6ebf57d"
+    },
+    {
+      "path": "UniXNU/drivers/SoftwareAES",
+      "owner": "zus12873",
+      "repo": "SoftwareAES",
+      "commit": "f0a748968973a1eb865d431e358cf1be902dbb11"
+    },
+    {
+      "path": "UniXNU/drivers/VirtioMmioBlock",
+      "owner": "UniXNU",
+      "repo": "VirtioMmioBlock",
+      "commit": "4e1013eb8c45077b57f8d38d61b389fe899ea1c3"
+    },
+    {
+      "path": "UniXNU/drivers/VirtioMmioConsole",
+      "owner": "UniXNU",
+      "repo": "VirtioMmioConsole",
+      "commit": "70253216890b2afcaa6333948726f896f84fc757"
+    },
+    {
+      "path": "UniXNU/kits/AdrenoFirmware",
+      "owner": "UniXNU",
+      "repo": "AdrenoFirmware",
+      "commit": "20ad3d7aca14bd46aecab6335c780f5413fa054b"
+    },
+    {
+      "path": "UniXNU/kits/AdrenoPM4",
+      "owner": "UniXNU",
+      "repo": "AdrenoPM4",
+      "commit": "282606b528b2595bc4274ea7490b62b323f35a5f"
+    },
+    {
+      "path": "UniXNU/kits/AirNir",
+      "owner": "UniXNU",
+      "repo": "AirNir",
+      "commit": "69ae6f36124e8fa941351dfc6667f7293d95d797"
+    },
+    {
+      "path": "UniXNU/kits/VerifiedRoot",
+      "owner": "UniXNU",
+      "repo": "VerifiedRoot",
+      "commit": "974f043d0c71ba2e60331483a41c6c6d35274ee3"
+    },
+    {
+      "path": "UniXNU/kits/XnuPrelink",
+      "owner": "zus12873",
+      "repo": "XnuPrelink",
+      "commit": "0ac4483f0ae82dda136c6fb831e43ddeb7924c30"
+    },
+    {
+      "path": "UniXNU-sheng/drivers/QcaBluetooth",
+      "owner": "zus12873",
+      "repo": "QcaBluetooth",
+      "commit": "2e10ce0cb3282d24ba511dc3ac11b9d108ec2073"
+    },
+    {
+      "path": "UniXNU-sheng/drivers/QcomCamera",
+      "owner": "UniXNU",
+      "repo": "QcomCamera",
+      "commit": "e84684dd850a3c9e4bd5dd3c1ed680af861c92af"
+    },
+    {
+      "path": "UniXNU-sheng/drivers/QcomDwc3",
+      "owner": "UniXNU",
+      "repo": "QcomDwc3",
+      "commit": "61dec8a73bf578217fca406339cb4948a5466fa8"
+    },
+    {
+      "path": "UniXNU-sheng/drivers/QcomIris",
+      "owner": "UniXNU",
+      "repo": "QcomIris",
+      "commit": "d037ff989b174053979275f0cb444811fa397c86"
+    },
+    {
+      "path": "UniXNU-sheng/drivers/ShengHidInput",
+      "owner": "zus12873",
+      "repo": "ShengHidInput",
+      "commit": "57ad33add7ec79c129c0c657307e009c2f09ff3a"
+    },
+    {
+      "path": "UniXNU-sheng/drivers/ShengNovatekTouch",
+      "owner": "zus12873",
+      "repo": "ShengNovatekTouch",
+      "commit": "3a7a0be1334fbebaea5081400e2d5481de4a26b4"
+    },
+    {
+      "path": "UniXNU-sheng/drivers/ShengPreflight",
+      "owner": "UniXNU",
+      "repo": "ShengPreflight",
+      "commit": "9cfc8d2c8d77f2008ba228fa6eff83d2c7ab7fd2"
+    },
+    {
+      "path": "UniXNU-sheng/drivers/ShengUfs",
+      "owner": "zus12873",
+      "repo": "ShengUfs",
+      "commit": "d9cdb02ce0f9a601224612cbbc791dc71c101801"
+    },
+    {
+      "path": "UniXNU-sheng/drivers/Ath12kWifi",
+      "owner": "zus12873",
+      "repo": "Ath12kWifi",
+      "commit": "aa9a1b024ffb5ca782fda6a4f43c23e32f5383af"
+    }
+  ]
+}

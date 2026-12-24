@@ -1,0 +1,18 @@
+已重启测试 Chrome（保留配置） 环境变量[] 开关[ --disable-gpu-rasterization]（09:00:35）
+[A1-disable-gpu-rasterization] done 共 16 轮，花屏 11 次
+[A1-disable-gpu-rasterization] 花屏轮数 11 / 16
+已重启测试 Chrome（保留配置） 环境变量[ NATIVE_METAL_DISABLE_UBWC=1] 开关[]（09:02:46）
+[B1-NM_DISABLE_UBWC] done 共 16 轮，花屏 8 次
+[B1-NM_DISABLE_UBWC] 花屏轮数 8 / 16
+已重启测试 Chrome（保留配置） 环境变量[ NATIVE_METAL_DISABLE_FAST_SYNC=1] 开关[]（09:04:47）
+[B3-NM_DISABLE_FAST_SYNC] done 共 16 轮，花屏 0 次
+[B3-NM_DISABLE_FAST_SYNC] 花屏轮数 0 / 16
+已重启测试 Chrome（保留配置） 环境变量[] 开关[ --disable-lcd-text]（09:06:50）
+[A3-disable-lcd-text] done 共 16 轮，花屏 8 次
+[A3-disable-lcd-text] 花屏轮数 8 / 16
+已重启测试 Chrome（保留配置） 环境变量[ NATIVE_METAL_FORCE_SYSMEM=1] 开关[]（09:09:13）
+[B2-NM_FORCE_SYSMEM] done 共 16 轮，花屏 12 次
+[B2-NM_FORCE_SYSMEM] 花屏轮数 12 / 16
+已重启测试 Chrome（保留配置） 环境变量[ NATIVE_METAL_PREFER_SYSMEM_1X=1] 开关[]（09:11:27）
+[B4-NM_PREFER_SYSMEM_1X] done 共 16 轮，花屏 14 次
+[B4-NM_PREFER_SYSMEM_1X] 花屏轮数 14 / 16

@@ -1,0 +1,6 @@
+#!/bin/sh
+# 给 xcodes 等程序用的 aria2c 包装：关掉 aria2 自带的域名解析，改用系统解析。
+# 原因：本机网络下域名服务器的应答不规范（dig 报 "Message parser reports malformed message packet"），
+# 系统解析器能容错，aria2 自带的解析器不能，报 "Name resolution failed"（12-13、12-23 两次遇到）。
+# 用法：xcodes install <版本> --aria2 <本文件的路径>
+exec /opt/homebrew/bin/aria2c --async-dns=false "$@"

@@ -1,0 +1,16 @@
+{"tag":"B1-control","mode":"layers","page":"visible 1500","fps":21,"frames":169,"submits":591,"submitUsPerSubmit":58.3,"submitTotalUsPerSec":4311,"gpuLevel":8,"gpuBusy":36}
+{"tag":"B1-control","mode":"canvas","page":"visible 40","fps":120.1,"frames":961,"submits":2913,"submitUsPerSubmit":22.5,"submitTotalUsPerSec":8196,"gpuLevel":3,"gpuBusy":39}
+{"tag":"B1-control","mode":"layers","page":"visible 1500","fps":20.9,"frames":168,"submits":576,"submitUsPerSubmit":61.1,"submitTotalUsPerSec":4396,"gpuLevel":8,"gpuBusy":53}
+{"tag":"B1-control","mode":"canvas","page":"visible 40","fps":120.1,"frames":961,"submits":2913,"submitUsPerSubmit":25.1,"submitTotalUsPerSec":9148,"gpuLevel":4,"gpuBusy":32}
+{"tag":"B2-DISABLE_FAST_SYNC","mode":"layers","page":"visible 1500","fps":19,"frames":152,"submits":560,"submitUsPerSubmit":50.1,"submitTotalUsPerSec":3505,"gpuLevel":8,"gpuBusy":42}
+{"tag":"B2-DISABLE_FAST_SYNC","mode":"canvas","page":"visible 40","fps":120,"frames":961,"submits":2928,"submitUsPerSubmit":27.9,"submitTotalUsPerSec":10218,"gpuLevel":4,"gpuBusy":36}
+{"tag":"B2-DISABLE_FAST_SYNC","mode":"layers","page":"visible 1500","fps":20.2,"frames":162,"submits":544,"submitUsPerSubmit":47.5,"submitTotalUsPerSec":3227,"gpuLevel":8,"gpuBusy":37}
+{"tag":"B2-DISABLE_FAST_SYNC","mode":"canvas","page":"visible 40","fps":120.1,"frames":961,"submits":2918,"submitUsPerSubmit":28.3,"submitTotalUsPerSec":10326,"gpuLevel":4,"gpuBusy":31}
+{"tag":"B3-control","mode":"layers","page":"visible 1500","fps":18.6,"frames":149,"submits":554,"submitUsPerSubmit":46.3,"submitTotalUsPerSec":3208,"gpuLevel":8,"gpuBusy":48}
+{"tag":"B3-control","mode":"canvas","page":"visible 40","fps":120.1,"frames":961,"submits":2919,"submitUsPerSubmit":28.9,"submitTotalUsPerSec":10534,"gpuLevel":4,"gpuBusy":34}
+{"tag":"B3-control","mode":"layers","page":"visible 1500","fps":19.4,"frames":156,"submits":539,"submitUsPerSubmit":49.5,"submitTotalUsPerSec":3335,"gpuLevel":8,"gpuBusy":39}
+{"tag":"B3-control","mode":"canvas","page":"visible 40","fps":120,"frames":961,"submits":2917,"submitUsPerSubmit":28.4,"submitTotalUsPerSec":10368,"gpuLevel":4,"gpuBusy":34}
+{"tag":"B4-DISABLE_FAST_SYNC","mode":"layers","page":"visible 1500","fps":19.8,"frames":159,"submits":542,"submitUsPerSubmit":51.5,"submitTotalUsPerSec":3490,"gpuLevel":8,"gpuBusy":50}
+{"tag":"B4-DISABLE_FAST_SYNC","mode":"canvas","page":"visible 40","fps":120,"frames":961,"submits":2920,"submitUsPerSubmit":29.6,"submitTotalUsPerSec":10814,"gpuLevel":4,"gpuBusy":32}
+{"tag":"B4-DISABLE_FAST_SYNC","mode":"layers","page":"visible 1500","fps":19.3,"frames":155,"submits":532,"submitUsPerSubmit":57.2,"submitTotalUsPerSec":3803,"gpuLevel":2,"gpuBusy":41}
+{"tag":"B4-DISABLE_FAST_SYNC","mode":"canvas","page":"visible 40","fps":119.8,"frames":959,"submits":2425,"submitUsPerSubmit":68.1,"submitTotalUsPerSec":20647,"gpuLevel":1,"gpuBusy":44}
